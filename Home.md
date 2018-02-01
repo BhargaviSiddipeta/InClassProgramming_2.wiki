@@ -38,3 +38,4 @@ Created a wiki page for ICP_2
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_2/blob/master/Documentation/wiki_icp2.PNG)
 
 
+Partners Wiki : https://github.com/shruthipinnamwar/CS5551-ASE-ICP
